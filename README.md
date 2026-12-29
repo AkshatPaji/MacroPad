@@ -39,17 +39,7 @@ currently:
 
 ## BOM
 
-## BOM
 
-| Component | Quantity | Price (INR) | Price (USD) | Link |
-|---|---:|---:|---:|---|
-| Raspberry Pi Pico W | 1 | ₹649 | $7.50 | [Robocraze](https://robocraze.com/products/raspberry-pi-pico-w/) |
-| Mechanical key switches | 9 | ₹22 each | $0.24 each | [Amazon - Serplex]([https://www.sunrom.com/c/key-switches?sort=price](https://www.amazon.in/Serplex%C2%AE-Mechanical-Keyboard-Switches-Transmission/dp/B0HN74FPJ4/ref=sr_1_16?nsdOptOutParam=true&sr=8-16)) |
-| Keycaps | 9 | ₹19 each | $0.22 each | [Sunrom](https://www.sunrom.com/c/key-switches?sort=price) |
-| EC11 rotary encoder | 1 | ₹55 | $0.64 | [Robocraze](https://robocraze.com/products/rotary-encoder-module) |
-| 10K potentiometers | 2 | ₹72 / pack of 5 | $0.83 / pack of 5 | [Robocraze](https://robocraze.com/products/10k-ohm-16mm-rotatory-variable-potentiometer-pack-of-5) |
-| Custom PCB | 1 | Custom PCB Printing | Varies | — |
-| 3D-printed enclosure | 1 | Custom 3d printing  | Varies | [Onshape](https://cad.onshape.com/documents/428738470c0b710f2948b551/w/bbe93a28f3f5e9dc5981026d/e/ec7b19dbd4d2597c81b9d2a0) |
 
 
 ## How to open
