@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,RaspberryPi_Pico_W_SMD_HandSolder,1,RaspberryPi_Pico_W,
+"RV1, RV2",Potentiometer_Omeg_PC16BU_Vertical,2,R_Potentiometer,
+"SW1, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9",SW_Cherry_MX_PCB_1.00u,9,SW_Push,
+SW10,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,1,RotaryEncoder_Switch,
