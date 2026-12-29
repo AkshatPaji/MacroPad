@@ -39,7 +39,15 @@ currently:
 
 ## BOM
 
+| Designator | Component           | Qty    | Unit Price ($) | Total ($)    | Status       |
+| ---------- | ------------------- | ------ | -------------- | ------------ | ------------ |
+| A1         | Raspberry Pi Pico W | 5      | 12.8243        | 64.1215      | Available    |
+| SW10       | ALPS EC11E18244AU   | 5      | 2.3577         | 11.7885      | Available    |
+| RV1, RV2   | Omeg PC16BU         | 10     | 0.3980         | 3.9800       | Out of Stock |
+| SW1–SW9    | Cherry MX Switch    | 45     | 0.6683         | 30.0735      | Out of Stock |
+|            | **Total**           | **65** |                | **109.9635** |              |
 
+minimal quantity in jlcpcb 
 
 
 ## How to open
